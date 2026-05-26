@@ -1,0 +1,72 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "code": "SP01",
+      "name": "Bánh mỳ"
+    },
+    {
+      "id": 2,
+      "code": "SP02",
+      "name": "Trà hoa cúc nho xanh"
+    },
+    {
+      "id": 4,
+      "code": "SP04",
+      "name": "Bạc xỉu"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 0,
+      "type": "IN",
+      "timeAt": "20:29 08/05/2026",
+      "quantity": 10,
+      "productId": 1
+    },
+    {
+      "id": 1,
+      "type": "IN",
+      "timeAt": "20:30 08/05/2026",
+      "quantity": 20,
+      "productId": 1
+    },
+    {
+      "id": 2,
+      "type": "OUT",
+      "timeAt": "20:32 08/05/2026",
+      "quantity": 10,
+      "productId": 1
+    },
+    {
+      "id": 3,
+      "type": "IN",
+      "timeAt": "27-05-2026 02:16:04",
+      "quantity": 2.5,
+      "productId": 2
+    },
+    {
+      "id": 4,
+      "type": "IN",
+      "timeAt": "27-05-2026 02:16:18",
+      "quantity": 0.5,
+      "productId": 2
+    },
+    {
+      "id": 5,
+      "type": "OUT",
+      "timeAt": "27-05-2026 02:30:49",
+      "quantity": 3.0,
+      "productId": 2
+    },
+    {
+      "id": 6,
+      "type": "IN",
+      "timeAt": "27-05-2026 02:31:39",
+      "quantity": 5.0,
+      "productId": 2
+    }
+  ],
+  "productMaxId": 4,
+  "transactionMaxId": 6
+}
